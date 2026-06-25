@@ -52,7 +52,7 @@ const About = () => {
               <li>Laravel</li>
               <li>Python</li>
               <li>Django</li>
-              <li>Django Rest Framework</li>
+              <li>DRF</li>
               <li>MySQL</li>
               <li>PostgreSQL</li>
               <li>MongoDB</li>
