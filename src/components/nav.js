@@ -11,6 +11,9 @@ const Nav = () => {
         <li>
           <a href="#projects">Projects</a>
         </li>
+        <li>
+          <a href="#footer">Contact</a>
+        </li>
       </ul>
     </nav>
   );

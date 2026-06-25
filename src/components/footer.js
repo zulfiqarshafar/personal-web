@@ -6,7 +6,7 @@ import iconLinkedin from "../images/icons/linkedin-48.png";
 
 const Footer = () => {
   return (
-    <footer>
+    <footer id="footer">
       <p className={styles.email}>zul.shafar@gmail.com</p>
       <div className={styles.socials}>
         <ul>

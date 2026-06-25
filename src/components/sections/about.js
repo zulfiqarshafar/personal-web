@@ -23,33 +23,39 @@ const About = () => {
           <div className={styles.description}>
             <div>
               <p>
-                I am a Web Developer with over three years of experience and
-                currently focusing on frontend development but also learning
-                some of backend development.
+                Dedicated Software Engineer experienced in full stack web
+                development with expertise in Vue, NodeJS, Python, React
+                and many more. Previously worked as a Backend Developer in a
+                private company that creates enterprise software and network
+                solutions, and specializes in mobile and web applications.
               </p>
               <p>
-                Currently I am learning and building a few personal projects
-                using ReactJS, ExpressJS and Sass. While also learning more
-                about new technologies, UI design, and software engineering.
+                I have experience working in a team with role including designing
+                interface, developing and maintaining web applications based on
+                user requirements, and writing technical documentation.
               </p>
               <p>
-                I have experience working in a team as a Software Engineer with
-                role including designing interface, developing and maintaining
-                web applications based on user requirements, deploying
-                application to production, and writing technical documentation.
+                Driven by my curiosity, I am continuously growing and learning
+                web development, software engineering, and user interface design.
+                Also eager to acquire new technologies and skills in the
+                ever-evolving field of web development.
               </p>
               <p>Some of my skills including:</p>
             </div>
             <ul className={styles.skillList}>
-              <li>JavaScript</li>
+              <li>Vue JS</li>
               <li>React JS</li>
-              <li>CSS</li>
+              <li>Tailwind CSS</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
               <li>PHP</li>
               <li>Laravel</li>
               <li>Python</li>
               <li>Django</li>
+              <li>Django Rest Framework</li>
               <li>MySQL</li>
               <li>PostgreSQL</li>
+              <li>MongoDB</li>
             </ul>
           </div>
           <div className={styles.imageContainer}>
